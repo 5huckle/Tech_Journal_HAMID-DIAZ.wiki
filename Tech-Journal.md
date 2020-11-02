@@ -2,7 +2,7 @@
 Tech Journal
 
 
-## OCTOBER 25, 2020
+### OCTOBER 25, 2020
 
 PERSONAL AREA NETWORK (PAN)
   These are personal devices that can communicate in close proximity through wired or wireless networking. 
@@ -65,7 +65,7 @@ Windows Registry
    Hkey_Classes_Root: Holds file associations and file links. The information held here is what allows the correct application to start when you double-click a filename in Windows Explorer/File Explorer or My Computer/Computer (provided that the file extension is registered).
    
 
-## NOVEMBER 1, 2020
+### NOVEMBER 1, 2020
 
 Server-based network is where there is a main server computer, this computer is more powerful than the average home computer and can support hosting multiple other computer nodes on the network.
 
@@ -81,11 +81,84 @@ Types of cables
 OSI (Open Systems Interconnect) Model
 
   Layer 1 (PHYSICAL)
+    Defines how bits are transferred and received. Defines the network media, connectors, and voltage levels. Data at this level is called 
+    bits. Hubs, cables, and NICs operate at this level.
   Layer 2 (DATA LINK)
+    Encapsulates bits into frames. Can provide error control. MAC address is at this layer. 
   Layer 3 (NETWORK)
+    Provides path selection between two networks. Routers reside at the network layer and send data toward the destination network. 
+    Encapsulated data at this layer is called a packet.
   Layer 4 (TRANSPORT)
+    Provides the mechanisms for how data is sent, such as reliability and error correction.
   Layer 5 (SESSION)
+    Manages the communication and synchronization between network devices.
   Layer 6 (PRESENTATION)
+    Translates data from one character set to another.
   Layer 7 (APPLICATION)
- 
-  
+    Provides network services (file, print, and messaging) to any software application running on the network. Firewalls (devices or software 
+    that inspect data for security purposes and filter traffic based on networking protocols and rules established by a network administrator) 
+    operate at this layer.
+
+  Each layer adds information to the data being sent across the network
+
+## TCP/IP MODEL
+
+  Application
+
+  Transport
+
+  Network Access
+
+  Internet
+
+## IPv4 
+
+Class A networks are large while Class C are small
+
+## NETWORKING STANDARDS
+<pre>
+  Standard
+
+Purpose
+
+802.11a
+
+Came after the 802.11b standard. Has speeds up to 54 Mbps but is incompatible with 802.11b. Operates in the 5 GHz range.
+
+802.11b
+
+Operates in the 2.4000 and 2.4835 GHz radio frequency ranges, with speeds up to 11 Mbps.
+
+802.11e
+
+Provides standards related to quality of service.
+
+802.11g
+
+Operates in the 2.4 GHz range, with speeds up to 54 Mbps, and is backward compatible with 802.11b.
+
+802.11i
+
+Relates to wireless network security and includes AES (Advanced Encryption Standard) for protecting data.
+
+802.11n
+
+Operates in the 2.4 and 5 GHz ranges and is backward compatible with the older 802.11a, b, and g equipment. Speeds up to 600 Mbps using MIMO antennas. Maximum of four simultaneous data streams.
+
+802.11ac
+
+Operates only in the 5 GHz range, which makes it backward compatible with 802.11n and 802.11a. Speeds up to 6.93 Gbps. Maximum of eight simultaneous data streams using MU-MIMO antennas.
+
+802.11ad
+
+Also known as WiGig and works in the 60 GHz range. Speeds up to 6.76 Gbps.
+
+</pre>
+
+
+
+
+
+
+
+
