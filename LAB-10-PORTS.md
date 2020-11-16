@@ -22,4 +22,4 @@
 
 1. -a didn't work. Literally the target and command wouldn't work together.
 2. -v just means verbose, explaining what it is doing.
-3. The only network has the ports open.
+3. The new command didn't work and NMAP wouldn't scan. The previous scan only brought up one host, so by default it had the most ports open.
