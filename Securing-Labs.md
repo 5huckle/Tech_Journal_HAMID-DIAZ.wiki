@@ -12,3 +12,11 @@ Get-ChildItem: Gets the files and folders in a file system drive
 <pre>
 net share shows all the visible users. By de-selecting 'Share this Folder' in the settings for the user's folder, we removed the user as a visible host.
 </pre>
+
+<pre>
+FileZilla has disappeared from the system
+</pre>
+
+All the ways I tried of removing the other users from the administration group failed. I couldn't figure it out.
+
+
